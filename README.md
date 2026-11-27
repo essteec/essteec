@@ -6,12 +6,14 @@
   <tr>
     <td valign="top">
       <p>
-        I'm currently working as a Full Stack Developer Intern at <strong>RDC Partner</strong>, <br>
-        contributing to a .NET and React project with Docker, PostgreSQL.
+        After building across React, .NET, Java, and data work, I'm now focusing on Go <br>
+        for backend development and I'm eager to learn Rust. I'm currently working on two <br>
+        personal projects—aiming to keep things simple, ship useful tools, and steadily <br>
+        deepen my backend craft.
       </p>
       <p>
-        Outside of application development, I enjoy exploring data and machine learning. <br>
-        I work and publish with music-focused datasets on <a href="https://www.kaggle.com/serkantysz">Kaggle</a>, including <br>
+        Outside of application development, I enjoy working with data and machine learning. <br>
+        I curate and publish music-focused datasets on <a href="https://www.kaggle.com/serkantysz">Kaggle</a>, covering <br>
         lyrics, metadata, NLP features, and audio embeddings.
       </p>
       <p>
