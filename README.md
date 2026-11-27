@@ -2,19 +2,14 @@
 
 <!-- markdownlint-disable MD033 -->
 
-<table>
+<table width="100%">
   <tr>
-    <td valign="top">
+    <td width="55%" valign="top">
       <p>
-        After building across React, .NET, Java, and data work, I'm now focusing on Go <br>
-        for backend development and I'm eager to learn Rust. I'm currently working on two <br>
-        personal projects—aiming to keep things simple, ship useful tools, and steadily <br>
-        deepen my backend craft.
+        After building across React, .NET, Java, and data work, I'm now focusing on Go for backend development and I'm eager to learn Rust. I'm currently working on two personal projects aiming to keep things simple, ship useful tools, and steadily deepen my backend craft.
       </p>
       <p>
-        Outside of application development, I enjoy working with data and machine learning. <br>
-        I curate and publish music-focused datasets on <a href="https://www.kaggle.com/serkantysz">Kaggle</a>, covering <br>
-        lyrics, metadata, NLP features, and audio embeddings.
+        Outside of application development, I enjoy working with data and machine learning. I curate and publish music-focused datasets on <a href="https://www.kaggle.com/serkantysz">Kaggle</a>, covering lyrics, metadata, NLP features, and audio embeddings.
       </p>
       <p>
       </p>
@@ -42,8 +37,8 @@
         <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
       </p>
     </td>
-    <td align="center" valign="top">
-        <img width="480" alt="output" src="https://github.com/user-attachments/assets/958552b5-b33c-4361-8b7f-d0c5edfcf3d2" />
+    <td width="45%" align="center" valign="top">
+        <img width="100%" alt="output" src="https://github.com/user-attachments/assets/958552b5-b33c-4361-8b7f-d0c5edfcf3d2" />
     </td>
   </tr>
 </table>
